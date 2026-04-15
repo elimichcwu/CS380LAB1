@@ -149,7 +149,15 @@ class Node{
 	   with a largest key
 	   */
 	   public int getMax(Node root){
-         //implement in here
+          if(root == null){
+     		 return -1;
+   }
+
+   	while(root.right != null){
+      		root = root.right;
+   }
+
+   	return root.value;
 	   }
 	   
 	   
