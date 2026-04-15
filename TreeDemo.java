@@ -53,10 +53,11 @@ class Node{
 	      }//closing main if-else 
 	   }
 	   
-	   /*
-	   pre-order traversal
-	   Prints the value of every node preorder
-	   */
+	/**
+	* Prints the tree in preorder traversal.
+ 	* Visits root, left subtree, then right subtree.
+ 	* @param root the root node of the tree
+	*/
 	   public void preOrderTraversal(Node root){
 		 if(root == null){
       			return;
@@ -70,9 +71,11 @@ class Node{
 
 	   
 	   
-	   /*
-	   in-order traversal
-	   */
+	/**
+ 	* Prints the tree in inorder traversal.
+ 	* Visits left subtree, root, then right subtree.
+ 	* @param root the root node of the tree
+ 	*/
 	   public void inOrderTraversal(Node root){
 	        if(root == null){
       			return;
@@ -85,9 +88,11 @@ class Node{
 	   
 	   
 	   
-	   /*
-	   post-order traversal
-	   */
+	/**
+ 	* Prints the tree in postorder traversal.
+ 	* Visits left subtree, right subtree, then root.
+ 	* @param root the root node of the tree
+ 	*/
 	  
 	   public void postOrderTraversal(Node root){
          if(root == null){
@@ -102,10 +107,12 @@ class Node{
 	   
 	   
 	   
-	   /*
-	   a method to find the node in the tree
-	   with a specific value
-	   */
+	 /**
+ 	* Searches for a specific value in the binary search tree.
+ 	* @param root the root node of the tree
+ 	* @param key the value to search for
+ 	* @return true if found, otherwise false
+ 	*/
 	   public boolean find(Node root, int key){
 		  if(root == null){
       		return false;
@@ -125,10 +132,11 @@ class Node{
 	   
 	   
 	   
-	   /*
-	   a method to find the node in the tree
-	   with a smallest key
-	   */
+	/**
+ 	* Returns the smallest value in the tree.
+ 	* @param root the root node of the tree
+ 	* @return the minimum value
+ 	*/
 	   public int getMin(Node root){
          if(root == null){
      	 return -1;
@@ -144,10 +152,11 @@ class Node{
 	  
 	  
 	  
-	   /*
-	   a method to find the node in the tree
-	   with a largest key
-	   */
+	/**
+ 	* Returns the largest value in the tree.
+ 	* @param root the root node of the tree
+ 	* @return the maximum value
+ 	*/
 	   public int getMax(Node root){
           if(root == null){
      		 return -1;
