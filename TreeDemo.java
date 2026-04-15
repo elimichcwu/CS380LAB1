@@ -58,7 +58,13 @@ class Node{
 	   Prints the value of every node preorder
 	   */
 	   public void preOrderTraversal(Node root){
-		//implement in here
+		 if(root == null){
+      			return;
+   }
+
+  	 	System.out.print(root.value + " ");
+   		preOrderTraversal(root.left);
+   		preOrderTraversal(root.right);
 		   
 	   }
 
