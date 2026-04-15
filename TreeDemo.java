@@ -130,7 +130,15 @@ class Node{
 	   with a smallest key
 	   */
 	   public int getMin(Node root){
-         //implement in here
+         if(root == null){
+     	 return -1;
+   }
+
+   	while(root.left != null){
+      	root = root.left;
+   }
+
+   	return root.value;
 	      
 	   }
 	  
